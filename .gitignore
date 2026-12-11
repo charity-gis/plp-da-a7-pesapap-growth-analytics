@@ -1,0 +1,13 @@
+# Generated database
+*.db
+
+# Generated data files (recreate with: python generate_data.py)
+users.csv
+transactions.csv
+experiment.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
